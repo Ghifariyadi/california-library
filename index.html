@@ -24,8 +24,8 @@ a{color:inherit}button{font:inherit}
 .hero{position:relative;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;overflow:hidden;isolation:isolate;text-align:center}
 .lt{position:absolute;z-index:-3;pointer-events:none;inset:-30%}
 .hero{background:#24519c;color:#EFEFE9}
-.l1{background:radial-gradient(56% 24% at 46% -6%,#b9bccb 0,#b9bccb00 100%),radial-gradient(30% 26% at 10% 8%,#8ea6c8 0,#8ea6c800 100%),radial-gradient(30% 28% at 80% 16%,#d8b3a5 0,#d8b3a500 100%),radial-gradient(22% 22% at 62% 24%,#c7a9b3 0,#c7a9b300 100%),radial-gradient(30% 36% at 8% 54%,#7b86ad 0,#7b86ad00 100%),radial-gradient(60% 38% at 50% 52%,#3f4282 0,#3f4282cc 45%,#3f428200 100%),radial-gradient(40% 40% at 40% 102%,#102f6e 0,#102f6e00 100%),radial-gradient(30% 34% at 74% 88%,#2c73c8 0,#2c73c800 100%),radial-gradient(30% 36% at 98% 66%,#5d87c2 0,#5d87c200 100%),#38569a;animation:d1 26s ease-in-out infinite alternate;will-change:transform}
-.l2{background:radial-gradient(24% 24% at 30% 28%,#e6c3b8b3 0,#e6c3b800 100%),radial-gradient(28% 26% at 64% 76%,#4a8be6a6 0,#4a8be600 100%);animation:d2 34s ease-in-out infinite alternate;will-change:transform}
+.l1{background:radial-gradient(56% 24% at 46% -6%,#b9bccb 0,#b9bccb00 100%),radial-gradient(30% 26% at 10% 8%,#8ea6c8 0,#8ea6c800 100%),radial-gradient(30% 28% at 80% 16%,#d8b3a5 0,#d8b3a500 100%),radial-gradient(22% 22% at 62% 24%,#c7a9b3 0,#c7a9b300 100%),radial-gradient(30% 36% at 8% 54%,#7b86ad 0,#7b86ad00 100%),radial-gradient(60% 38% at 50% 52%,#3f4282 0,#3f4282cc 45%,#3f428200 100%),radial-gradient(40% 40% at 40% 102%,#102f6e 0,#102f6e00 100%),radial-gradient(30% 34% at 74% 88%,#2c73c8 0,#2c73c800 100%),radial-gradient(30% 36% at 98% 66%,#5d87c2 0,#5d87c200 100%),#38569a;animation:d1 17s ease-in-out infinite alternate;will-change:transform}
+.l2{background:radial-gradient(24% 24% at 30% 28%,#e6c3b8b3 0,#e6c3b800 100%),radial-gradient(28% 26% at 64% 76%,#4a8be6a6 0,#4a8be600 100%);animation:d2 22s ease-in-out infinite alternate;will-change:transform}
 .grain{position:absolute;inset:0;z-index:-2;opacity:.14;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.3 0 0 0 0 0.3 0 0 0 0 0.3 0 0 0 0.9 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
 .fb{display:none}
 @keyframes d1{to{transform:translate3d(-13%,9%,0) rotate(13deg) scale(1.2)}}
@@ -36,12 +36,12 @@ nav div{display:flex;gap:4px 26px;padding:0 20px;border-radius:999px;background:
 nav a{font-size:15px;text-decoration:none;padding:10px 0;color:#EFEFE9;transition:color .5s var(--ease)}nav a:hover{color:#fff}
 .mid{align-self:center;padding:24px max(5vw,18px);max-width:1240px;width:100%;margin:0 auto;display:grid;justify-items:center}
 h1{font-weight:500;font-size:clamp(40px,5.6vw,92px);line-height:1.04;letter-spacing:-.035em;filter:drop-shadow(0 1px 0 #13336f59) drop-shadow(0 2px 0 #13336f33) drop-shadow(0 10px 22px #13336f4d);margin:0;max-width:16em;text-wrap:balance;font-variation-settings:'opsz' 144}
-h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
-h1 .w>span{display:inline-block;transform:translateY(108%);transition:transform 1.4s var(--ease);color:#F3F1EC;background:linear-gradient(180deg,#FBFAF6 0%,#F3F0EA 55%,#E6D9D0 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.ready h1 .w>span{transform:none}
-.lede{font-size:clamp(17px,1.5vw,20px);font-weight:300;max-width:32em;margin:30px 0 38px;color:#fff;text-shadow:0 1px 12px #0f2a6859;opacity:0;transform:translateY(14px);transition:opacity 1.4s var(--ease) .9s,transform 1.4s var(--ease) .9s}
-.cta{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:center;align-items:center;opacity:0;transform:translateY(14px);transition:opacity 1.4s var(--ease) 1.1s,transform 1.4s var(--ease) 1.1s}
-.ready .lede,.ready .cta{opacity:1;transform:none}
+h1 .w{display:inline-block;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
+h1 .w>span{display:inline-block;transform:translateY(.42em);opacity:0;filter:blur(12px);transition:transform 1.1s cubic-bezier(.16,1,.3,1),opacity .7s cubic-bezier(.4,0,.2,1),filter .9s cubic-bezier(.4,0,.2,1);will-change:transform,filter;color:#F3F1EC;background:linear-gradient(180deg,#FBFAF6 0%,#F3F0EA 55%,#E6D9D0 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.ready h1 .w>span{transform:none;opacity:1;filter:blur(0)}
+.lede{font-size:clamp(17px,1.5vw,20px);font-weight:300;max-width:32em;margin:30px 0 38px;color:#fff;text-shadow:0 1px 12px #0f2a6859;opacity:0;transform:translateY(16px);filter:blur(8px);transition:opacity 1.1s cubic-bezier(.16,1,.3,1) .5s,transform 1.1s cubic-bezier(.16,1,.3,1) .5s,filter .9s cubic-bezier(.4,0,.2,1) .5s}
+.cta{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:center;align-items:center;opacity:0;transform:translateY(16px);filter:blur(8px);transition:opacity 1.1s cubic-bezier(.16,1,.3,1) .62s,transform 1.1s cubic-bezier(.16,1,.3,1) .62s,filter .9s cubic-bezier(.4,0,.2,1) .62s}
+.ready .lede,.ready .cta{opacity:1;transform:none;filter:blur(0)}
 .glass{background:linear-gradient(180deg,#ffffffa6,#ffffff47);backdrop-filter:blur(16px) saturate(1.7);-webkit-backdrop-filter:blur(16px) saturate(1.7);border:1px solid #ffffffc7;box-shadow:inset 0 1px 0 #fff,inset 0 -1px 1px #ffffff80,inset 0 0 18px #ffffff40,0 12px 32px -14px #2a3a6052}
 .pill{display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:0 28px 0 30px;border-radius:999px;background:#EFEFE9;color:#15306b;font-weight:500;font-size:16px;text-decoration:none;transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
 .pill:hover{transform:translateY(-2px);background:#fff}
@@ -61,7 +61,7 @@ h1 .w>span{display:inline-block;transform:translateY(108%);transition:transform 
 @keyframes bob{0%,100%{transform:translateY(-3px);opacity:.7}50%{transform:translateY(3px);opacity:1}}
 .band{padding-block:clamp(56px,8vw,120px);padding-inline:max(5vw,18px)}
 .wrap{max-width:1240px;margin:0 auto}
-.rv{opacity:0;transform:translateY(30px);transition:opacity 1.4s var(--ease) var(--d,0s),transform 1.4s var(--ease) var(--d,0s)}.rv.shown{opacity:1;transform:none}
+.rv{opacity:0;transform:translateY(22px);transition:opacity 1s cubic-bezier(.16,1,.3,1) var(--d,0s),transform 1.1s cubic-bezier(.16,1,.3,1) var(--d,0s)}.rv.shown{opacity:1;transform:none}
 h2{font-weight:400;font-size:clamp(34px,4vw,56px);line-height:1.04;letter-spacing:-.03em;margin:0}
 .stage{perspective:1600px}
 .browser{border-radius:18px;overflow:hidden;background:#ebe7de;border:1px solid #d9d3c5;box-shadow:0 50px 100px -50px #2b2a2459,0 18px 40px -26px #2b2a2440;transform-origin:50% 0;will-change:transform}
@@ -86,8 +86,8 @@ h2{font-weight:400;font-size:clamp(34px,4vw,56px);line-height:1.04;letter-spacin
 .pips span{margin-left:8px;min-width:3.6em}
 @media(max-width:600px){.pips button{display:none}}
 /* slide text */
-.e{opacity:0;transform:translateY(14px);transition:opacity 1.2s var(--ease) var(--d,0s),transform 1.2s var(--ease) var(--d,0s)}
-.on .e{opacity:1;transform:none}
+.e{opacity:0;transform:translateY(10px);filter:blur(5px);transition:opacity .8s cubic-bezier(.16,1,.3,1) var(--d,0s),transform .95s cubic-bezier(.16,1,.3,1) var(--d,0s),filter .7s cubic-bezier(.4,0,.2,1) var(--d,0s)}
+.on .e{opacity:1;transform:none;filter:blur(0)}
 .acc{color:var(--acc)}
 .big{font-weight:600;letter-spacing:-.035em;line-height:.98;margin:0}
 .lite{font-weight:300}
@@ -476,7 +476,6 @@ html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
     <p class="lede">Spending, opening hours, visits, programs and outreach across every California library system, from the IMLS Public Libraries Survey.</p>
     <div class="cta">
       <a class="pill" href="#slides">View slides <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 2v11M3 8.5l5 5 5-5"/></svg></a>
-      <button type="button" class="tl" id="hexbtn"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3.5" y="2" width="11" height="14" rx="2"/><path d="M6.5 6h5M6.5 9h5M6.5 12h3"/></svg>Hex notebook</button>
     </div>
   </div>
   <a class="cue" href="#slides"><span>Scroll</span><span class="c" aria-hidden="true"></span></a>
@@ -677,7 +676,7 @@ const TX = JSON.parse(document.getElementById('txt').textContent);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const T = s => esc(s).replace(/\n/g, '<br>');
 
-const t = document.getElementById('title'); t.innerHTML = t.textContent.split(' ').map((w, i) => `<span class="w"><span style="transition-delay:${(.15 + i * .07).toFixed(2)}s">${w}</span></span>`).join(' ');
+const t = document.getElementById('title'); t.innerHTML = t.textContent.split(' ').map((w, i) => `<span class="w"><span style="transition-delay:${(.08 + i * .055).toFixed(2)}s">${w}</span></span>`).join(' ');
 requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.add('ready')));
 
 // ---------- DATA (current values; swap for the Hex export when uploaded) ----------
@@ -901,7 +900,6 @@ if (!(brEl.requestFullscreen || brEl.webkitRequestFullscreen)) dotsEl.querySelec
 const rvs = document.querySelectorAll('.rv');
 if ('IntersectionObserver' in window && !RM) { const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('shown'); io.unobserve(en.target); } }), { rootMargin:'0px 0px -10% 0px' }); rvs.forEach(r => io.observe(r)); } else rvs.forEach(r => r.classList.add('shown'));
 const mid = document.getElementById('hero-mid'), br = document.getElementById('browser'); let tk = false;
-document.getElementById('hexbtn').addEventListener('click', ev => ev.preventDefault());
 function onScroll(){ tk = false; if (RM) return; const yy = scrollY, h = innerHeight;
   if (yy < h * 1.2) { mid.style.transform = `translate3d(0,${yy * .2}px,0)`; mid.style.opacity = Math.max(0, 1 - yy / (h * .8)); }
   const r = br.getBoundingClientRect(), q = Math.min(1, Math.max(0, (h - r.top) / (h * .8))); br.style.transform = `translateY(${(1 - q) * 40}px) scale(${.95 + q * .05}) rotateX(${(1 - q) * 5}deg)`; }
