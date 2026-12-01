@@ -896,6 +896,24 @@ dotsEl.addEventListener('click', ev => { const b = ev.target.closest('button'); 
 barEl.addEventListener('click', ev => { if (brEl.classList.contains('min') && !ev.target.closest('.dots')) { brEl.classList.remove('min'); dotsEl.querySelector('.my').setAttribute('aria-pressed', false); } });
 if (!(brEl.requestFullscreen || brEl.webkitRequestFullscreen)) dotsEl.querySelector('.mg').setAttribute('aria-disabled', 'true');
 
+// ---------- Heavier, smoother wheel scrolling (mouse and trackpad only; touch stays native) ----------
+if (!RM && matchMedia('(pointer:fine)').matches) {
+  let tgt = scrollY, cur = scrollY, raf = 0;
+  const maxY = () => document.documentElement.scrollHeight - innerHeight;
+  const tick = () => { const d = tgt - cur; if (Math.abs(d) < .4) { cur = tgt; scrollTo({ top:cur, behavior:'instant' }); raf = 0; return; } cur += d * .09; scrollTo({ top:cur, behavior:'instant' }); raf = requestAnimationFrame(tick); };
+  addEventListener('wheel', ev => {
+    if (ev.ctrlKey || ev.deltaY === 0 || Math.abs(ev.deltaX) > Math.abs(ev.deltaY) || document.fullscreenElement) return;
+    for (let n = ev.target; n && n !== document.body && n !== document.documentElement; n = n.parentElement) {
+      if (n.nodeType !== 1) continue; const cs = getComputedStyle(n);
+      if (/(auto|scroll)/.test(cs.overflowY) && n.scrollHeight > n.clientHeight + 1) { const top = n.scrollTop <= 0 && ev.deltaY < 0, bot = n.scrollTop + n.clientHeight >= n.scrollHeight - 1 && ev.deltaY > 0; if (!top && !bot) return; }
+    }
+    ev.preventDefault(); if (!raf) tgt = cur = scrollY;
+    tgt = Math.max(0, Math.min(maxY(), tgt + (ev.deltaMode === 1 ? ev.deltaY * 32 : ev.deltaY) * .75));
+    if (!raf) raf = requestAnimationFrame(tick);
+  }, { passive:false });
+  addEventListener('scroll', () => { if (!raf) tgt = cur = scrollY; }, { passive:true });
+}
+
 // ---------- Reveals and parallax ----------
 const rvs = document.querySelectorAll('.rv');
 if ('IntersectionObserver' in window && !RM) { const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('shown'); io.unobserve(en.target); } }), { rootMargin:'0px 0px -10% 0px' }); rvs.forEach(r => io.observe(r)); } else rvs.forEach(r => r.classList.add('shown'));
